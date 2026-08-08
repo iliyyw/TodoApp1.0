@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fa">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TodoList</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- باکس ورود/ثبت‌نام -->
+    <div id="loginBox" class="login-box">
+      <h2>Welcome</h2>
+      <input type="text" id="firstName" placeholder="First Name" />
+      <input type="text" id="lastName" placeholder="Last Name" />
+      <select id="job">
+        <option value="">Choose your role</option>
+        <option value="Student">🎓 Student</option>
+        <option value="Employee">💼 Employee</option>
+        <option value="Freelancer">💻 Freelancer</option>
+        <option value="Athlete">🏋️ Athlete</option>
+        <option value="Business Owner">🏢 Business Owner</option>
+        <option value="Other">👤 Other</option>
+      </select>
+      <button id="startBtn">Continue</button>
+    </div>
+
+    <!-- بدنه اصلی اپلیکیشن -->
+    <div class="container">
+      <div class="header-top">
+        <div id="welcome"></div>
+        <button id="logoutBtn">
+          <i class="fa-solid fa-right-from-bracket"></i> Logout
+        </button>
+      </div>
+
+      <h1><i class="fa-solid fa-list-check"></i> Todo App</h1>
+
+      <!-- نوار پیشرفت -->
+      <div class="progress-container">
+        <div class="progress-bar">
+          <div id="progressFill"></div>
+        </div>
+        <p id="progressText">0%</p>
+      </div>
+
+      <!-- جستجو -->
+      <input type="text" id="search" placeholder="Search tasks..." />
+
+      <!-- فیلترها -->
+      <div class="filters">
+        <button id="all">All</button>
+        <button id="active">Active</button>
+        <button id="completed">Completed</button>
+        <select id="categoryFilter">
+          <option value="All">All Categories</option>
+          <option value="Study">📚 Study</option>
+          <option value="Work">💼 Work</option>
+          <option value="Gym">🏋️ Gym</option>
+          <option value="Shopping">🛒 Shopping</option>
+          <option value="Personal">❤️ Personal</option>
+        </select>
+      </div>
+
+      <!-- فرم افزودن کار جدید -->
+      <div class="input-box">
+        <input id="input" type="text" placeholder="Enter your task..." />
+        <select id="category">
+          <option value="Study">📚 Study</option>
+          <option value="Work">💼 Work</option>
+          <option value="Gym">🏋️ Gym</option>
+          <option value="Shopping">🛒 Shopping</option>
+          <option value="Personal" selected>❤️ Personal</option>
+        </select>
+        <select id="priority">
+          <option value="Low">🟢 Low</option>
+          <option value="Medium">🟡 Medium</option>
+          <option value="High">🔴 High</option>
+        </select>
+        <input type="date" id="deadlineDate" />
+        <!-- 🔴 اصلاح شد: تغییر id از deadlinetime به deadlineTime -->
+        <input type="time" id="deadlineTime" />
+        <button id="addbtn"><i class="fa-solid fa-plus"></i></button>
+      </div>
+
+      <!-- لیست کارها -->
+      <ul id="list"></ul>
+
+      <div id="counter"></div>
+      <button id="clearCompleted">Clear Completed</button>
+      <div id="toast"></div>
+
+      <!-- مودال ویرایش -->
+      <div id="editModal" class="modal">
+        <div class="modal-content">
+          <h2>Edit Todo</h2>
+          <input type="text" id="editInput" />
+          <div class="modal-buttons">
+            <button id="saveEdit">Save</button>
+            <button id="cancelEdit">Cancel</button>
+          </div>
+        </div>
+      </div>
+      <footer class="footer">
+        <p>created by <strong>Iliyyw</strong></p>
+        <div class="social-links">
+          <a href="https://github.com/iliyyw" target="_blank">
+            <i class="fa-brands fa-github"></i> Github
+          </a>
+          <a
+            href="https://www.instagram.com/iliyyw?igsh=OG1iOHZrN2FwcTY4"
+            target="_blank"
+          >
+            <i class="fa-brands fa-instagram"></i> Instagram
+          </a>
+          <a href="t.me/iliyyw" target="_blank">
+            <i class="fa-brands fa-telegram"></i> Telegram
+          </a>
+        </div>
+        <span>version 1.0</span>
+      </footer>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

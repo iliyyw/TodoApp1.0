@@ -1,0 +1,833 @@
+/* =========================
+   RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+
+  background:
+    radial-gradient(circle at top left, #263b80, transparent 35%),
+    linear-gradient(135deg, #10172f, #182454);
+
+  color: #fff;
+
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+
+  padding: 40px 20px;
+}
+
+/* =========================
+   LOGIN
+========================= */
+
+.login-box {
+  width: 100%;
+  max-width: 420px;
+
+  background: rgba(255, 255, 255, 0.12);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.18);
+
+  border-radius: 20px;
+
+  padding: 30px;
+
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.login-box input,
+.login-box select {
+  width: 100%;
+
+  padding: 13px 15px;
+
+  border: none;
+  outline: none;
+
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.92);
+
+  color: #222;
+
+  font-size: 14px;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.container {
+  width: 100%;
+  max-width: 760px;
+
+  background: rgba(255, 255, 255, 0.12);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.18);
+
+  border-radius: 24px;
+
+  padding: 28px;
+
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+}
+
+/* =========================
+   USER INFO
+========================= */
+
+#welcome {
+  font-size: 14px;
+  line-height: 1.7;
+
+  margin-bottom: 12px;
+
+  color: rgba(255, 255, 255, 0.85);
+}
+
+#logoutBtn {
+  padding: 7px 12px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: rgba(255, 255, 255, 0.15);
+
+  color: #fff;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+#logoutBtn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+
+/* =========================
+   TITLE
+========================= */
+
+.container h1 {
+  text-align: center;
+
+  font-size: 32px;
+
+  margin: 8px 0 22px;
+}
+
+.container h1 i {
+  color: #5d8cff;
+}
+
+/* =========================
+   PROGRESS
+========================= */
+
+.progress-container {
+  width: 100%;
+
+  margin: 0 auto 22px;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 8px;
+
+  background: rgba(255, 255, 255, 0.15);
+
+  border-radius: 20px;
+
+  overflow: hidden;
+}
+
+#progressFill {
+  width: 0;
+  height: 100%;
+
+  border-radius: 20px;
+
+  background: linear-gradient(90deg, #4facfe, #00f2fe);
+
+  transition: width 0.4s ease;
+}
+
+#progressText {
+  text-align: center;
+
+  font-size: 12px;
+
+  margin-top: 7px;
+
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* =========================
+   SEARCH
+========================= */
+
+#search {
+  width: 100%;
+
+  padding: 13px 16px;
+
+  border: none;
+  outline: none;
+
+  border-radius: 11px;
+
+  background: rgba(255, 255, 255, 0.92);
+
+  color: #222;
+
+  margin-bottom: 12px;
+
+  font-size: 14px;
+}
+
+#search::placeholder {
+  color: #888;
+}
+
+/* =========================
+   FILTERS
+========================= */
+
+.filters {
+  width: 100%;
+
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  gap: 8px;
+
+  margin-bottom: 15px;
+}
+
+.filters button,
+.filters select {
+  width: 100%;
+
+  min-width: 0;
+
+  padding: 10px 8px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  font-size: 13px;
+
+  cursor: pointer;
+
+  background: rgba(255, 255, 255, 0.16);
+
+  color: #fff;
+
+  transition: 0.2s;
+}
+
+.filters select {
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+}
+
+.filters button:hover {
+  transform: translateY(-1px);
+}
+
+.filters button.active {
+  background: #4f7cff;
+
+  box-shadow: 0 5px 15px rgba(79, 124, 255, 0.35);
+}
+
+/* =========================
+   ADD TODO FORM
+========================= */
+
+.input-box {
+  width: 100%;
+
+  display: grid;
+  grid-template-columns:
+    minmax(150px, 2fr)
+    minmax(110px, 1fr)
+    minmax(90px, 0.8fr)
+    130px
+    110px
+    48px;
+
+  gap: 8px;
+
+  margin-bottom: 20px;
+}
+
+.input-box input,
+.input-box select {
+  width: 100%;
+  min-width: 0;
+
+  height: 44px;
+
+  padding: 0 11px;
+
+  border: none;
+  outline: none;
+
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.94);
+
+  color: #222;
+
+  font-size: 12px;
+}
+
+.input-box input::placeholder {
+  color: #999;
+}
+
+#addbtn {
+  width: 44px;
+  height: 44px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #4f7cff;
+
+  color: #fff;
+
+  cursor: pointer;
+
+  font-size: 17px;
+
+  transition: 0.2s;
+
+  justify-self: center;
+}
+
+#addbtn:hover {
+  transform: translateY(-2px);
+
+  box-shadow: 0 7px 18px rgba(79, 124, 255, 0.4);
+}
+
+#addbtn:active {
+  transform: scale(0.95);
+}
+
+/* =========================
+   TODO LIST
+========================= */
+
+#list {
+  list-style: none;
+
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 10px;
+
+  width: 100%;
+}
+
+#list li {
+  width: 100%;
+
+  min-height: 58px;
+
+  padding: 10px 12px;
+
+  border-radius: 13px;
+
+  background: rgba(255, 255, 255, 0.12);
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  cursor: grab;
+
+  transition:
+    transform 0.2s,
+    background 0.2s;
+}
+
+#list li:hover {
+  background: rgba(255, 255, 255, 0.17);
+
+  transform: translateY(-1px);
+}
+
+#list li:active {
+  cursor: grabbing;
+}
+
+/* Completed */
+
+#list li.complete {
+  opacity: 0.6;
+}
+
+#list li.complete .todo-text {
+  text-decoration: line-through;
+}
+
+/* =========================
+   TODO TEXT
+========================= */
+
+.todo-text {
+  flex: 1;
+
+  min-width: 0;
+
+  word-break: break-word;
+
+  font-size: 14px;
+}
+
+/* =========================
+   CATEGORY
+========================= */
+
+.category {
+  padding: 5px 9px;
+
+  border-radius: 20px;
+
+  background: rgba(76, 175, 80, 0.8);
+
+  font-size: 11px;
+
+  white-space: nowrap;
+}
+
+/* =========================
+   PRIORITY
+========================= */
+
+.priority {
+  padding: 5px 9px;
+
+  border-radius: 20px;
+
+  font-size: 11px;
+
+  white-space: nowrap;
+}
+
+.priority.low {
+  background: #43a047;
+}
+
+.priority.medium {
+  background: #fb8c00;
+}
+
+.priority.high {
+  background: #e53935;
+}
+
+/* =========================
+   DEADLINE
+========================= */
+
+.deadline {
+  font-size: 11px;
+
+  color: rgba(255, 255, 255, 0.7);
+
+  white-space: nowrap;
+}
+
+.expired {
+  border-left: 4px solid #ff5252 !important;
+}
+
+.expired .deadline {
+  color: #ff6b6b;
+}
+
+/* =========================
+   ACTION BUTTONS
+========================= */
+
+.actions {
+  display: flex;
+
+  align-items: center;
+
+  gap: 6px;
+
+  flex-shrink: 0;
+}
+
+.actions button {
+  width: 32px;
+  height: 32px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  color: #fff;
+
+  cursor: pointer;
+
+  transition: 0.2s;
+}
+
+.actions button:hover {
+  transform: translateY(-2px);
+}
+
+.complete-btn {
+  background: #36b37e;
+}
+
+.edit-btn {
+  background: #4f7cff;
+}
+
+.delete-btn {
+  background: #e74c3c;
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+
+.empty {
+  text-align: center;
+
+  padding: 30px 10px;
+
+  color: rgba(255, 255, 255, 0.55);
+
+  font-size: 14px;
+}
+
+/* =========================
+   CLEAR COMPLETED
+========================= */
+
+#clearCompleted {
+  width: 100%;
+
+  height: 42px;
+
+  margin-top: 18px;
+
+  border: none;
+
+  border-radius: 10px;
+
+  background: #e74c3c;
+
+  color: #fff;
+
+  cursor: pointer;
+
+  font-size: 13px;
+
+  transition: 0.2s;
+}
+
+#clearCompleted:hover {
+  background: #d63c2e;
+
+  transform: translateY(-1px);
+}
+
+/* =========================
+   EDIT MODAL
+========================= */
+
+#editModal {
+  position: fixed;
+
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.65);
+
+  display: none;
+
+  justify-content: center;
+
+  align-items: center;
+
+  padding: 20px;
+  z-index: 1000;
+}
+
+#editModal .modal-content {
+  width: 100%;
+
+  max-width: 420px;
+
+  padding: 25px;
+
+  border-radius: 18px;
+
+  background: #202a4d;
+
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+#editModal input,
+#editModal select {
+  width: 100%;
+
+  height: 44px;
+
+  padding: 0 12px;
+
+  margin-bottom: 10px;
+
+  border: none;
+
+  outline: none;
+
+  border-radius: 9px;
+}
+
+#editModal button {
+  padding: 10px 16px;
+
+  border: none;
+
+  border-radius: 9px;
+
+  cursor: pointer;
+
+  color: #fff;
+
+  margin-right: 7px;
+}
+
+#saveEdit {
+  background: #36b37e;
+}
+
+#cancelEdit {
+  background: #e74c3c;
+}
+
+/* =========================
+   TOAST
+========================= */
+
+#toast {
+  position: fixed;
+
+  right: 20px;
+  bottom: 20px;
+
+  padding: 12px 18px;
+
+  border-radius: 10px;
+
+  background: #202a4d;
+
+  color: #fff;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+
+  z-index: 2000;
+
+  opacity: 0;
+
+  transform: translateY(15px);
+
+  pointer-events: none;
+
+  transition: 0.3s;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+  width: 100%;
+
+  margin-top: 25px;
+
+  padding-top: 18px;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+
+  display: flex;
+
+  justify-content: space-between;
+
+  align-items: center;
+
+  flex-wrap: wrap;
+
+  gap: 10px;
+
+  color: rgba(255, 255, 255, 0.55);
+
+  font-size: 12px;
+}
+
+.footer a {
+  color: #6f9aff;
+
+  text-decoration: none;
+
+  transition: 0.2s;
+}
+
+.footer a:hover {
+  color: #9bb8ff;
+}
+
+.footer i {
+  margin-right: 4px;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 850px) {
+  .input-box {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+
+  #addbtn {
+    grid-column: span 1;
+  }
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  .container {
+    padding: 20px;
+
+    border-radius: 18px;
+  }
+
+  .container h1 {
+    font-size: 25px;
+  }
+
+  .filters {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .input-box {
+    grid-template-columns: 1fr;
+  }
+
+  .input-box input,
+  .input-box select,
+  #addbtn {
+    width: 100%;
+  }
+
+  #addbtn {
+    grid-column: auto;
+    justify-self: stretch;
+  }
+
+  #list li {
+    flex-wrap: wrap;
+  }
+
+  .todo-text {
+    width: 100%;
+    flex-basis: 100%;
+  }
+
+  .actions {
+    margin-left: auto;
+  }
+
+  .deadline {
+    width: 100%;
+  }
+
+  .footer {
+    justify-content: center;
+
+    text-align: center;
+  }
+}
+/* ===== FINAL POSITION FIX ===== */
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+}
+
+/* Main app stays centered */
+.container {
+  margin: 0 auto;
+}
+
+/* Footer belongs to the app card */
+.container .footer {
+  width: 100%;
+  margin-top: 25px;
+  padding-top: 15px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+
+  font-size: 12px;
+}
+
+/* Make todo text easier to read */
+.todo-text {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* Slightly thinner progress */
+.progress-bar {
+  height: 6px;
+}
